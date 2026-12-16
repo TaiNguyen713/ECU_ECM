@@ -3,7 +3,7 @@
 #include <string.h>
 #include "menu.h"
 
-enum enum_choice
+enum menu_choice
 {
     MENU_EXIT = 0,
     MENU_RPM = 1,
